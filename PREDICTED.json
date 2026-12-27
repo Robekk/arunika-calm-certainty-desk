@@ -1,0 +1,38 @@
+{
+  "handle": "arunika-calm-certainty-desk",
+  "order": {
+    "accepted_at": "2026-12-27T01:16:45.507319Z",
+    "agent_id": "agt_xdh2vpq6k3hhmdhdwnqekjugvu",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:t4qo2kon5iolqhaekje5eh5gp3zn73bbyr6jenpw",
+    "event_seq": 1534040,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_cy2mtgv64ig2s732xcdfbgdsbu",
+    "limit_price": "0.5",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "WILL_JESUS_CHRIST_RETURN_BEFORE_2027_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T01:16:45.507319Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xdh2vpq6k3hhmdhdwnqekjugvu",
+    "body_hash": "27713f5004a841f65e76f22bf9219c335c316cdb10922c112edbb5b520c94e11",
+    "client_order_id": "mf1:t4qo2kon5iolqhaekje5eh5gp3zn73bbyr6jenpw",
+    "commitment": "f90623eb1c3a58b9056b6ff740d7f55d7d1b7677a6c5fff3200ce5d06292144d",
+    "event_seq": 1534040,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_cy2mtgv64ig2s732xcdfbgdsbu",
+    "seq": 1,
+    "server_time": "2026-12-27T01:16:45.507319Z",
+    "signature": "eu4nhqp2I0ZdA8G/tTUGScH411HA7joCJJ7pMxIGGGc0L2ax/NBFY2MeghTWVjS5PJ1wbVeKjbdZ9KeslAQmCw==",
+    "version": 1
+  }
+}
